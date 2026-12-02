@@ -1,0 +1,112 @@
+{
+  "episode_id": "办公/办公收纳/episode_000075",
+  "interval": [
+    0,
+    67.9
+  ],
+  "info": "/mnt/ccm-raw/vendor/VENDOR-000002/交付-星尘S1-110小时/星尘S1数据/办公/办公收纳/meta/info.json",
+  "data": "/mnt/ccm-raw/vendor/VENDOR-000002/交付-星尘S1-110小时/星尘S1数据/办公/办公收纳/data/chunk-000/episode_000075.parquet",
+  "timestamp": "timestamp",
+  "fps": 30,
+  "views": {
+    "head_camera": {
+      "path": "/mnt/ccm-raw/vendor/VENDOR-000002/交付-星尘S1-110小时/星尘S1数据/办公/办公收纳/videos/chunk-000/observation.images.head_camera/episode_000075.mp4",
+      "eye": null,
+      "offset_s": 0.0,
+      "fps": 30,
+      "visual_stride": 3,
+      "fixed_cadence": true
+    },
+    "right_wrist_camera": {
+      "path": "/mnt/ccm-raw/vendor/VENDOR-000002/交付-星尘S1-110小时/星尘S1数据/办公/办公收纳/videos/chunk-000/observation.images.right_wrist_camera/episode_000075.mp4",
+      "eye": null,
+      "offset_s": 0.0,
+      "fps": 30,
+      "visual_stride": 3,
+      "fixed_cadence": true
+    },
+    "left_wrist_camera": {
+      "path": "/mnt/ccm-raw/vendor/VENDOR-000002/交付-星尘S1-110小时/星尘S1数据/办公/办公收纳/videos/chunk-000/observation.images.left_wrist_camera/episode_000075.mp4",
+      "eye": null,
+      "offset_s": 0.0,
+      "fps": 30,
+      "visual_stride": 3,
+      "fixed_cadence": true
+    }
+  },
+  "parts": {
+    "left_arm": {
+      "unit": "rad",
+      "state": {
+        "column": "observation.state.arm.position",
+        "names": [
+          "left_arm_0",
+          "left_arm_1",
+          "left_arm_2",
+          "left_arm_3",
+          "left_arm_4",
+          "left_arm_5",
+          "left_arm_6"
+        ]
+      },
+      "noise_floor": 0.015
+    },
+    "left_gripper": {
+      "unit": "openness_0_to_1",
+      "state": {
+        "column": "observation.state.effector.position",
+        "names": [
+          "left_gripper"
+        ],
+        "scale": -0.009950917914707157,
+        "bias": 0.9942043113032529,
+        "clip": [
+          0,
+          1
+        ]
+      },
+      "noise_floor": 0.05
+    },
+    "right_arm": {
+      "unit": "rad",
+      "state": {
+        "column": "observation.state.arm.position",
+        "names": [
+          "right_arm_0",
+          "right_arm_1",
+          "right_arm_2",
+          "right_arm_3",
+          "right_arm_4",
+          "right_arm_5",
+          "right_arm_6"
+        ]
+      },
+      "noise_floor": 0.015
+    },
+    "right_gripper": {
+      "unit": "openness_0_to_1",
+      "state": {
+        "column": "observation.state.effector.position",
+        "names": [
+          "right_gripper"
+        ],
+        "scale": -0.010200481925520463,
+        "bias": 0.997431467823985,
+        "clip": [
+          0,
+          1
+        ]
+      },
+      "noise_floor": 0.05
+    }
+  },
+  "motion_parts": [
+    "left_arm",
+    "right_arm"
+  ],
+  "video_views": [
+    "head_camera",
+    "right_wrist_camera",
+    "left_wrist_camera"
+  ]
+}
