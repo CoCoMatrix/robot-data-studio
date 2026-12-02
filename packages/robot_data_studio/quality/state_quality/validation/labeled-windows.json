@@ -1,0 +1,1188 @@
+{
+ "description": "Rounds 6-8 human-labeled 6 s windows (Astribot S1, LingYu); operator results of state-quality v1.0.",
+ "summary": {
+  "window_grade_le3": {
+   "tp": 17,
+   "fp": 1,
+   "fn": 4,
+   "tn": 24
+  },
+  "pilot2_grade_le3": {
+   "tp": 5,
+   "fp": 0,
+   "fn": 16,
+   "tn": 25
+  },
+  "recommended_rule_removed": {
+   "tp": 18,
+   "fp": 1,
+   "fn": 3,
+   "tn": 25
+  }
+ },
+ "windows": [
+  {
+   "uid": "r6-Q01",
+   "round": 6,
+   "dataset": "lingyu",
+   "episode": "sort_screws_and_nuts/episode_000210",
+   "interval": [
+    0.0,
+    6.0
+   ],
+   "human_grade": 5,
+   "human_note": "机械臂进行了多次的快速抓取，质量很高",
+   "excluded": null,
+   "pilot2_grade": 5,
+   "window_grade": 5,
+   "subtask_grade": 5,
+   "removed": false,
+   "reasons": [],
+   "defect_share": 0.0,
+   "caps": [],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r6-Q02",
+   "round": 6,
+   "dataset": "astribot-s1",
+   "episode": "家居/衣服装袋/episode_000021",
+   "interval": [
+    104.0667,
+    110.0667
+   ],
+   "human_grade": 5,
+   "human_note": "将一件衣服放入袋子中，左臂使用了多次完成任务，不算快速抖动",
+   "excluded": null,
+   "pilot2_grade": 5,
+   "window_grade": 5,
+   "subtask_grade": 5,
+   "removed": false,
+   "reasons": [],
+   "defect_share": 0.0,
+   "caps": [],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r6-Q03",
+   "round": 6,
+   "dataset": "astribot-s1",
+   "episode": "家居/铺床/episode_000056",
+   "interval": [
+    105.0667,
+    111.0667
+   ],
+   "human_grade": 5,
+   "human_note": "叠被子任务的中间过程，没有连续抖动问题",
+   "excluded": null,
+   "pilot2_grade": 5,
+   "window_grade": 5,
+   "subtask_grade": 5,
+   "removed": false,
+   "reasons": [],
+   "defect_share": 0.0,
+   "caps": [],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r6-Q04",
+   "round": 6,
+   "dataset": "astribot-s1",
+   "episode": "家居/衣服装袋/episode_000021",
+   "interval": [
+    36.0667,
+    42.0667
+   ],
+   "human_grade": 5,
+   "human_note": "左手将衣服拿起之后抖了一下，按理来说没问题，不过这条样本误判也没关系，的确比较难",
+   "excluded": "human: misjudging is acceptable",
+   "pilot2_grade": 5,
+   "window_grade": 5,
+   "subtask_grade": 5,
+   "removed": false,
+   "reasons": [],
+   "defect_share": 0.0,
+   "caps": [],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r6-Q05",
+   "round": 6,
+   "dataset": "astribot-s1",
+   "episode": "家居/衣服装袋/episode_000081",
+   "interval": [
+    72.0667,
+    78.0667
+   ],
+   "human_grade": 5,
+   "human_note": "右手将衣服塞入袋子中，反复操作不算抖动，在完整执行塞入操作",
+   "excluded": null,
+   "pilot2_grade": 5,
+   "window_grade": 5,
+   "subtask_grade": 5,
+   "removed": false,
+   "reasons": [],
+   "defect_share": 0.0,
+   "caps": [],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r6-Q06",
+   "round": 6,
+   "dataset": "lingyu",
+   "episode": "fold_airplane_box/episode_000042",
+   "interval": [
+    11.8444,
+    17.8444
+   ],
+   "human_grade": 5,
+   "human_note": "左臂在反复执行上下夹取纸箱子操作，也不算来回抖动",
+   "excluded": null,
+   "pilot2_grade": 5,
+   "window_grade": 5,
+   "subtask_grade": 5,
+   "removed": false,
+   "reasons": [],
+   "defect_share": 0.0,
+   "caps": [],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r6-Q07",
+   "round": 6,
+   "dataset": "lingyu",
+   "episode": "stack_jenga_tower_5layers/episode_000219",
+   "interval": [
+    9.0889,
+    15.0889
+   ],
+   "human_grade": 3,
+   "human_note": "左臂夹取物体失败导致轻微抖动重试，动作可以打为3分往下",
+   "excluded": null,
+   "pilot2_grade": 4,
+   "window_grade": 3,
+   "subtask_grade": 3,
+   "removed": true,
+   "reasons": [
+    "evidence_share"
+   ],
+   "defect_share": 0.1704,
+   "caps": [
+    "fast_reversal"
+   ],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r6-Q08",
+   "round": 6,
+   "dataset": "astribot-s1",
+   "episode": "家居/整理饭碗/episode_000011",
+   "interval": [
+    81.0667,
+    87.0667
+   ],
+   "human_grade": 4,
+   "human_note": "右手夹持物体缓慢移动，4分",
+   "excluded": null,
+   "pilot2_grade": null,
+   "window_grade": null,
+   "subtask_grade": null,
+   "removed": false,
+   "reasons": [],
+   "defect_share": 0.0,
+   "caps": [],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r6-Q09",
+   "round": 6,
+   "dataset": "lingyu",
+   "episode": "place_medal_in_box/episode_000048",
+   "interval": [
+    33.0222,
+    39.0222
+   ],
+   "human_grade": 5,
+   "human_note": "右手开启盒子，移动比较迅速，不算来回抖动",
+   "excluded": null,
+   "pilot2_grade": 5,
+   "window_grade": 5,
+   "subtask_grade": 5,
+   "removed": false,
+   "reasons": [],
+   "defect_share": 0.0,
+   "caps": [],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r6-Q10",
+   "round": 6,
+   "dataset": "lingyu",
+   "episode": "put_tennis_ball_in_bucket/episode_001676",
+   "interval": [
+    58.7778,
+    64.7778
+   ],
+   "human_grade": 3,
+   "human_note": "右臂夹持网球，移动韩漫，能看出停顿卡顿感，3分",
+   "excluded": null,
+   "pilot2_grade": 3,
+   "window_grade": 3,
+   "subtask_grade": 3,
+   "removed": true,
+   "reasons": [
+    "pilot2_low"
+   ],
+   "defect_share": 0.0,
+   "caps": [],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r6-Q11",
+   "round": 6,
+   "dataset": "lingyu",
+   "episode": "fold_airplane_box/episode_000042",
+   "interval": [
+    34.0222,
+    40.0222
+   ],
+   "human_grade": 5,
+   "human_note": "左臂执行打开纸箱的任务，移动较迅速",
+   "excluded": null,
+   "pilot2_grade": 5,
+   "window_grade": 5,
+   "subtask_grade": 5,
+   "removed": false,
+   "reasons": [],
+   "defect_share": 0.0,
+   "caps": [],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r6-Q12",
+   "round": 6,
+   "dataset": "astribot-s1",
+   "episode": "家居/清理果皮/episode_000065",
+   "interval": [
+    35.0333,
+    41.0333
+   ],
+   "human_grade": 3,
+   "human_note": "0.33s这一帧机械臂动作突变了",
+   "excluded": null,
+   "pilot2_grade": 5,
+   "window_grade": 5,
+   "subtask_grade": 3,
+   "removed": true,
+   "reasons": [
+    "state_discontinuity"
+   ],
+   "defect_share": 0.0,
+   "caps": [
+    "state_clock_irregular",
+    "state_discontinuity"
+   ],
+   "bad_data": false,
+   "state_discontinuity": true
+  },
+  {
+   "uid": "r6-Q13",
+   "round": 6,
+   "dataset": "astribot-s1",
+   "episode": "家居/衣服装袋/episode_000021",
+   "interval": [
+    86.0667,
+    92.0667
+   ],
+   "human_grade": 5,
+   "human_note": "左臂执行将衣服塞入袋子内操作，行动流畅迅速",
+   "excluded": null,
+   "pilot2_grade": 5,
+   "window_grade": 5,
+   "subtask_grade": 5,
+   "removed": false,
+   "reasons": [],
+   "defect_share": 0.0,
+   "caps": [],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r6-Q14",
+   "round": 6,
+   "dataset": "astribot-s1",
+   "episode": "家居/砧板归架/episode_000004",
+   "interval": [
+    48.0667,
+    54.0667
+   ],
+   "human_grade": 4,
+   "human_note": "未执行操作，双臂保持复位状态进行平移",
+   "excluded": null,
+   "pilot2_grade": 5,
+   "window_grade": 3,
+   "subtask_grade": 3,
+   "removed": true,
+   "reasons": [
+    "evidence_share"
+   ],
+   "defect_share": 0.2222,
+   "caps": [
+    "micro_oscillation"
+   ],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r7-Q01",
+   "round": 7,
+   "dataset": "lingyu",
+   "episode": "put_tennis_ball_in_bucket/episode_001326",
+   "interval": [
+    0.0,
+    6.0
+   ],
+   "human_grade": 3,
+   "human_note": "0.33s左臂抖动，2.4s右臂拿球之前抖动",
+   "excluded": null,
+   "pilot2_grade": 5,
+   "window_grade": 3,
+   "subtask_grade": 3,
+   "removed": true,
+   "reasons": [
+    "evidence_share"
+   ],
+   "defect_share": 0.1296,
+   "caps": [
+    "fast_reversal",
+    "micro_oscillation"
+   ],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r7-Q02",
+   "round": 7,
+   "dataset": "astribot-s1",
+   "episode": "家居/衣服装袋/episode_000048",
+   "interval": [
+    121.0667,
+    127.0667
+   ],
+   "human_grade": 4,
+   "human_note": "1s之后双臂同时抖动将衣物抖入包中，允许误判低分",
+   "excluded": "human: misjudging is acceptable",
+   "pilot2_grade": 3,
+   "window_grade": 3,
+   "subtask_grade": 3,
+   "removed": true,
+   "reasons": [
+    "evidence_share",
+    "pilot2_low"
+   ],
+   "defect_share": 0.45,
+   "caps": [
+    "fast_reversal",
+    "micro_oscillation",
+    "travel_oscillation"
+   ],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r7-Q03",
+   "round": 7,
+   "dataset": "lingyu",
+   "episode": "insert_shape_blocks/episode_000924",
+   "interval": [
+    36.2222,
+    42.2222
+   ],
+   "human_grade": 3,
+   "human_note": "任务完成，但是左臂存在轻微抖动情况，整个时间创均存在该问题",
+   "excluded": null,
+   "pilot2_grade": 4,
+   "window_grade": 4,
+   "subtask_grade": 4,
+   "removed": false,
+   "reasons": [],
+   "defect_share": 0.0,
+   "caps": [],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r7-Q04",
+   "round": 7,
+   "dataset": "lingyu",
+   "episode": "fold_towel_into_box/episode_002043",
+   "interval": [
+    28.0222,
+    34.0222
+   ],
+   "human_grade": 5,
+   "human_note": "手臂协作完成了折叠毛巾任务，双臂运行平稳",
+   "excluded": null,
+   "pilot2_grade": 4,
+   "window_grade": 4,
+   "subtask_grade": 4,
+   "removed": false,
+   "reasons": [],
+   "defect_share": 0.0,
+   "caps": [],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r7-Q05",
+   "round": 7,
+   "dataset": "astribot-s1",
+   "episode": "家居/晾衣服/episode_000038",
+   "interval": [
+    0.0,
+    6.0
+   ],
+   "human_grade": 4,
+   "human_note": "机械臂移动较慢",
+   "excluded": null,
+   "pilot2_grade": 5,
+   "window_grade": 5,
+   "subtask_grade": 5,
+   "removed": false,
+   "reasons": [],
+   "defect_share": 0.0,
+   "caps": [],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r7-Q06",
+   "round": 7,
+   "dataset": "astribot-s1",
+   "episode": "办公/插充电器/episode_000068",
+   "interval": [
+    9.0333,
+    15.0333
+   ],
+   "human_grade": 3,
+   "human_note": "右臂靠近充电器时存在停顿，卡顿现象",
+   "excluded": null,
+   "pilot2_grade": 3,
+   "window_grade": 3,
+   "subtask_grade": 3,
+   "removed": true,
+   "reasons": [
+    "pilot2_low"
+   ],
+   "defect_share": 0.0,
+   "caps": [],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r7-Q07",
+   "round": 7,
+   "dataset": "lingyu",
+   "episode": "fold_airplane_box/episode_000509",
+   "interval": [
+    18.1333,
+    24.1333
+   ],
+   "human_grade": 5,
+   "human_note": "左臂夹持纸箱未动，右臂反复夹取纸板，动作未见停顿或抖动",
+   "excluded": null,
+   "pilot2_grade": 4,
+   "window_grade": 4,
+   "subtask_grade": 4,
+   "removed": false,
+   "reasons": [],
+   "defect_share": 0.0,
+   "caps": [],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r7-Q08",
+   "round": 7,
+   "dataset": "lingyu",
+   "episode": "stack_jenga_tower_8layers/episode_000147",
+   "interval": [
+    30.0222,
+    36.0222
+   ],
+   "human_grade": 5,
+   "human_note": "手臂协作叠积木，未见抖动或停顿",
+   "excluded": null,
+   "pilot2_grade": 5,
+   "window_grade": 5,
+   "subtask_grade": 5,
+   "removed": false,
+   "reasons": [],
+   "defect_share": 0.0,
+   "caps": [],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r7-Q09",
+   "round": 7,
+   "dataset": "lingyu",
+   "episode": "stack_jenga_tower_7layers/episode_000255",
+   "interval": [
+    15.0222,
+    21.0222
+   ],
+   "human_grade": 5,
+   "human_note": "双臂协作叠积木，未见停顿或抖动",
+   "excluded": null,
+   "pilot2_grade": 5,
+   "window_grade": 5,
+   "subtask_grade": 5,
+   "removed": false,
+   "reasons": [],
+   "defect_share": 0.0,
+   "caps": [],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r7-Q10",
+   "round": 7,
+   "dataset": "lingyu",
+   "episode": "sort_desk_items/episode_000006",
+   "interval": [
+    0.0,
+    6.0
+   ],
+   "human_grade": 3,
+   "human_note": "左臂未执行动作，但是存在明显抖动停顿问题",
+   "excluded": null,
+   "pilot2_grade": 3,
+   "window_grade": 3,
+   "subtask_grade": 3,
+   "removed": true,
+   "reasons": [
+    "pilot2_low"
+   ],
+   "defect_share": 0.0,
+   "caps": [],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r7-Q11",
+   "round": 7,
+   "dataset": "lingyu",
+   "episode": "insert_shape_blocks/episode_000773",
+   "interval": [
+    0.0,
+    6.0
+   ],
+   "human_grade": 3,
+   "human_note": "左臂存在抖动问题",
+   "excluded": null,
+   "pilot2_grade": 3,
+   "window_grade": 3,
+   "subtask_grade": 3,
+   "removed": true,
+   "reasons": [
+    "evidence_share",
+    "pilot2_low"
+   ],
+   "defect_share": 0.5426,
+   "caps": [
+    "frequent_stop_go",
+    "micro_oscillation"
+   ],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r7-Q12",
+   "round": 7,
+   "dataset": "astribot-s1",
+   "episode": "家居/砧板归架/episode_000068",
+   "interval": [
+    52.0667,
+    58.0667
+   ],
+   "human_grade": 3,
+   "human_note": "将砧板放置架子上任务完成，双臂复原移至原位时左臂 存在抖动现象",
+   "excluded": null,
+   "pilot2_grade": 5,
+   "window_grade": 3,
+   "subtask_grade": 3,
+   "removed": true,
+   "reasons": [
+    "evidence_share"
+   ],
+   "defect_share": 0.0833,
+   "caps": [
+    "fast_reversal",
+    "micro_oscillation"
+   ],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r7-Q13",
+   "round": 7,
+   "dataset": "astribot-s1",
+   "episode": "家居/铺床/episode_000021",
+   "interval": [
+    66.0667,
+    72.0667
+   ],
+   "human_grade": 5,
+   "human_note": "手臂协作拿取被套，平移至枕头旁，未见抖动停顿",
+   "excluded": null,
+   "pilot2_grade": 5,
+   "window_grade": 5,
+   "subtask_grade": 5,
+   "removed": false,
+   "reasons": [],
+   "defect_share": 0.0,
+   "caps": [],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r7-Q14",
+   "round": 7,
+   "dataset": "astribot-s1",
+   "episode": "家居/整理抹布/episode_000082",
+   "interval": [
+    80.0667,
+    86.0667
+   ],
+   "human_grade": 4,
+   "human_note": "双臂进行复位，速度不算特别迅速，但也未见明显抖动停顿",
+   "excluded": null,
+   "pilot2_grade": 5,
+   "window_grade": 5,
+   "subtask_grade": 5,
+   "removed": false,
+   "reasons": [],
+   "defect_share": 0.0,
+   "caps": [],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r8-Q01",
+   "round": 8,
+   "dataset": "astribot-s1",
+   "episode": "家居/晾衣服/episode_000056",
+   "interval": [
+    60.0667,
+    66.0667
+   ],
+   "human_grade": 3,
+   "human_note": "1.2s左臂存在抖动，不确定是移动导致还是控制导致的",
+   "excluded": null,
+   "pilot2_grade": 4,
+   "window_grade": 3,
+   "subtask_grade": 3,
+   "removed": true,
+   "reasons": [
+    "evidence_share"
+   ],
+   "defect_share": 0.1556,
+   "caps": [
+    "micro_oscillation"
+   ],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r8-Q02",
+   "round": 8,
+   "dataset": "astribot-s1",
+   "episode": "家居/衣服装袋/episode_000066",
+   "interval": [
+    22.0667,
+    28.0667
+   ],
+   "human_grade": 2,
+   "human_note": "对于衣物放入操作，后面也算作抖动，要不然感觉很容易漏过真正的抖动，这一类操作后面在尝试别的方式进行捞回",
+   "excluded": null,
+   "pilot2_grade": 5,
+   "window_grade": 3,
+   "subtask_grade": 3,
+   "removed": true,
+   "reasons": [
+    "evidence_share"
+   ],
+   "defect_share": 0.1889,
+   "caps": [
+    "fast_reversal",
+    "travel_oscillation"
+   ],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r8-Q03",
+   "round": 8,
+   "dataset": "lingyu",
+   "episode": "insert_shape_blocks/episode_000773",
+   "interval": [
+    15.1111,
+    21.1111
+   ],
+   "human_grade": 3,
+   "human_note": "左臂在拿取和放置过程中存在轻微抖动现象，在拿取物体之前存在轻微停顿现象",
+   "excluded": null,
+   "pilot2_grade": 4,
+   "window_grade": 4,
+   "subtask_grade": 4,
+   "removed": false,
+   "reasons": [],
+   "defect_share": 0.0,
+   "caps": [],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r8-Q04",
+   "round": 8,
+   "dataset": "astribot-s1",
+   "episode": "办公/插充电器/episode_000498",
+   "interval": [
+    13.5667,
+    19.5667
+   ],
+   "human_grade": 2,
+   "human_note": "右臂拿取充电器准备插入插座时存在突然向前的情况，算作动作跳变",
+   "excluded": null,
+   "pilot2_grade": 4,
+   "window_grade": 3,
+   "subtask_grade": 3,
+   "removed": true,
+   "reasons": [
+    "evidence_share"
+   ],
+   "defect_share": 0.3056,
+   "caps": [
+    "frequent_stop_go"
+   ],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r8-Q05",
+   "round": 8,
+   "dataset": "lingyu",
+   "episode": "sort_blocks_by_print/episode_000187",
+   "interval": [
+    130.0222,
+    136.0222
+   ],
+   "human_grade": 2,
+   "human_note": "左手剧烈抖动",
+   "excluded": null,
+   "pilot2_grade": 4,
+   "window_grade": 3,
+   "subtask_grade": 3,
+   "removed": true,
+   "reasons": [
+    "evidence_share"
+   ],
+   "defect_share": 0.1444,
+   "caps": [
+    "travel_oscillation"
+   ],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r8-Q06",
+   "round": 8,
+   "dataset": "lingyu",
+   "episode": "sort_blocks_by_print/episode_000203",
+   "interval": [
+    0.0,
+    6.0
+   ],
+   "human_grade": 4,
+   "human_note": "双手交接积木，没有看到明显问题",
+   "excluded": null,
+   "pilot2_grade": 4,
+   "window_grade": 4,
+   "subtask_grade": 4,
+   "removed": false,
+   "reasons": [],
+   "defect_share": 0.0,
+   "caps": [],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r8-Q07",
+   "round": 8,
+   "dataset": "lingyu",
+   "episode": "fold_towel_into_box/episode_000096",
+   "interval": [
+    13.0222,
+    19.0222
+   ],
+   "human_grade": 4,
+   "human_note": "",
+   "excluded": null,
+   "pilot2_grade": 5,
+   "window_grade": 5,
+   "subtask_grade": 5,
+   "removed": false,
+   "reasons": [],
+   "defect_share": 0.0,
+   "caps": [],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r8-Q08",
+   "round": 8,
+   "dataset": "lingyu",
+   "episode": "insert_shape_blocks/episode_000773",
+   "interval": [
+    6.0,
+    12.0
+   ],
+   "human_grade": 3,
+   "human_note": "左臂拿取物体时考虑停顿，没有直接拿起",
+   "excluded": null,
+   "pilot2_grade": 4,
+   "window_grade": 3,
+   "subtask_grade": 3,
+   "removed": true,
+   "reasons": [
+    "evidence_share"
+   ],
+   "defect_share": 0.3463,
+   "caps": [
+    "frequent_stop_go"
+   ],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r8-Q09",
+   "round": 8,
+   "dataset": "astribot-s1",
+   "episode": "家居/晾衣服/episode_000056",
+   "interval": [
+    54.0667,
+    60.0667
+   ],
+   "human_grade": 3,
+   "human_note": "移动时双臂存在抖动",
+   "excluded": null,
+   "pilot2_grade": 4,
+   "window_grade": 3,
+   "subtask_grade": 3,
+   "removed": true,
+   "reasons": [
+    "evidence_share"
+   ],
+   "defect_share": 0.1667,
+   "caps": [
+    "micro_oscillation"
+   ],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r8-Q10",
+   "round": 8,
+   "dataset": "astribot-s1",
+   "episode": "家居/衣服装袋/episode_000066",
+   "interval": [
+    120.0667,
+    126.0667
+   ],
+   "human_grade": 3,
+   "human_note": "双臂提起袋子抖动，不符合常规动作，算作来回抖动",
+   "excluded": null,
+   "pilot2_grade": 3,
+   "window_grade": 3,
+   "subtask_grade": 3,
+   "removed": true,
+   "reasons": [
+    "evidence_share",
+    "pilot2_low"
+   ],
+   "defect_share": 0.3944,
+   "caps": [
+    "fast_reversal",
+    "travel_oscillation"
+   ],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r8-Q11",
+   "round": 8,
+   "dataset": "astribot-s1",
+   "episode": "家居/衣服装袋/episode_000066",
+   "interval": [
+    40.0667,
+    46.0667
+   ],
+   "human_grade": 3,
+   "human_note": "右手将衣服反复塞入袋中，非常规动作，可以算作抖动",
+   "excluded": null,
+   "pilot2_grade": 4,
+   "window_grade": 3,
+   "subtask_grade": 3,
+   "removed": true,
+   "reasons": [
+    "evidence_share"
+   ],
+   "defect_share": 0.1222,
+   "caps": [
+    "fast_reversal"
+   ],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r8-Q12",
+   "round": 8,
+   "dataset": "lingyu",
+   "episode": "put_tennis_ball_in_bucket/episode_001779",
+   "interval": [
+    0.0,
+    6.0
+   ],
+   "human_grade": 4,
+   "human_note": "未见明显动作问题，移动较缓慢，没有特别顺畅",
+   "excluded": null,
+   "pilot2_grade": 5,
+   "window_grade": 5,
+   "subtask_grade": 5,
+   "removed": false,
+   "reasons": [],
+   "defect_share": 0.0,
+   "caps": [],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r8-Q13",
+   "round": 8,
+   "dataset": "lingyu",
+   "episode": "put_tennis_ball_in_bucket/episode_002269",
+   "interval": [
+    15.1111,
+    21.1111
+   ],
+   "human_grade": 4,
+   "human_note": "右臂仅在球塞入球桶后存在细微抖动",
+   "excluded": null,
+   "pilot2_grade": 4,
+   "window_grade": 4,
+   "subtask_grade": 4,
+   "removed": false,
+   "reasons": [],
+   "defect_share": 0.0,
+   "caps": [],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r8-Q14",
+   "round": 8,
+   "dataset": "lingyu",
+   "episode": "stack_jenga_tower_7layers/episode_000413",
+   "interval": [
+    34.7111,
+    40.7111
+   ],
+   "human_grade": 3,
+   "human_note": "右臂在无操作时 存在抖动",
+   "excluded": null,
+   "pilot2_grade": 5,
+   "window_grade": 3,
+   "subtask_grade": 3,
+   "removed": true,
+   "reasons": [
+    "evidence_share"
+   ],
+   "defect_share": 0.1111,
+   "caps": [
+    "fast_reversal"
+   ],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r8-Q15",
+   "round": 8,
+   "dataset": "lingyu",
+   "episode": "fold_airplane_box/episode_000615",
+   "interval": [
+    34.0222,
+    40.0222
+   ],
+   "human_grade": 5,
+   "human_note": "",
+   "excluded": null,
+   "pilot2_grade": 4,
+   "window_grade": 4,
+   "subtask_grade": 4,
+   "removed": false,
+   "reasons": [],
+   "defect_share": 0.0037,
+   "caps": [],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r8-Q16",
+   "round": 8,
+   "dataset": "astribot-s1",
+   "episode": "办公/挂抹布/episode_000297",
+   "interval": [
+    20.0333,
+    26.0333
+   ],
+   "human_grade": 5,
+   "human_note": "",
+   "excluded": null,
+   "pilot2_grade": 5,
+   "window_grade": 5,
+   "subtask_grade": 5,
+   "removed": false,
+   "reasons": [],
+   "defect_share": 0.0,
+   "caps": [],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r8-Q17",
+   "round": 8,
+   "dataset": "astribot-s1",
+   "episode": "家居/摆放餐具/episode_000061",
+   "interval": [
+    78.0667,
+    84.0667
+   ],
+   "human_grade": 4,
+   "human_note": "",
+   "excluded": null,
+   "pilot2_grade": 5,
+   "window_grade": 5,
+   "subtask_grade": 5,
+   "removed": false,
+   "reasons": [],
+   "defect_share": 0.0,
+   "caps": [],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r8-Q18",
+   "round": 8,
+   "dataset": "lingyu",
+   "episode": "fold_airplane_box/episode_000378",
+   "interval": [
+    4.3333,
+    10.3333
+   ],
+   "human_grade": 5,
+   "human_note": "",
+   "excluded": null,
+   "pilot2_grade": 5,
+   "window_grade": 5,
+   "subtask_grade": 5,
+   "removed": false,
+   "reasons": [],
+   "defect_share": 0.0,
+   "caps": [],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r8-Q19",
+   "round": 8,
+   "dataset": "astribot-s1",
+   "episode": "办公/整理药箱/episode_000292",
+   "interval": [
+    7.5667,
+    13.5667
+   ],
+   "human_grade": 5,
+   "human_note": "",
+   "excluded": null,
+   "pilot2_grade": 5,
+   "window_grade": 5,
+   "subtask_grade": 5,
+   "removed": false,
+   "reasons": [],
+   "defect_share": 0.0,
+   "caps": [],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r8-Q20",
+   "round": 8,
+   "dataset": "astribot-s1",
+   "episode": "家居/衣服装袋/episode_000002",
+   "interval": [
+    100.0667,
+    106.0667
+   ],
+   "human_grade": 3,
+   "human_note": "右臂将义务塞入袋中，可算作抖动",
+   "excluded": null,
+   "pilot2_grade": 4,
+   "window_grade": 3,
+   "subtask_grade": 3,
+   "removed": true,
+   "reasons": [
+    "evidence_share"
+   ],
+   "defect_share": 0.1667,
+   "caps": [
+    "fast_reversal"
+   ],
+   "bad_data": false,
+   "state_discontinuity": false
+  },
+  {
+   "uid": "r8-Q21",
+   "round": 8,
+   "dataset": "lingyu",
+   "episode": "fold_towel_into_box/episode_002307",
+   "interval": [
+    9.0222,
+    15.0222
+   ],
+   "human_grade": 3,
+   "human_note": "左右臂在无操作任务时反复启动夹爪",
+   "excluded": null,
+   "pilot2_grade": 5,
+   "window_grade": 5,
+   "subtask_grade": 5,
+   "removed": false,
+   "reasons": [],
+   "defect_share": 0.0,
+   "caps": [],
+   "bad_data": false,
+   "state_discontinuity": false
+  }
+ ]
+}

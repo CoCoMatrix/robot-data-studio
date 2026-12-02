@@ -1,0 +1,145 @@
+[
+  {
+    "id": "release_subtask_0",
+    "episode_id": "办公/办公收纳/episode_000075",
+    "interval": [
+      0.0,
+      12.033333333333333
+    ],
+    "version": "state-quality-v1.0",
+    "grade": 5,
+    "label": "5",
+    "remove": false,
+    "reasons": [],
+    "state_quality": 5.0,
+    "window_grade": 5,
+    "pilot2_grade": 5,
+    "defect_seconds": 0.0,
+    "defect_share": 0.0,
+    "observed_seconds": 12.0333,
+    "review_required": false,
+    "bad_data": false,
+    "state_timing_jitter": 0.0,
+    "state_clock_irregular": false,
+    "caps": [],
+    "evidence": []
+  },
+  {
+    "id": "release_subtask_1",
+    "episode_id": "办公/办公收纳/episode_000075",
+    "interval": [
+      12.033333333333333,
+      28.533333333333335
+    ],
+    "version": "state-quality-v1.0",
+    "grade": 4,
+    "label": "4",
+    "remove": false,
+    "reasons": [],
+    "state_quality": 4.9253,
+    "window_grade": 5,
+    "pilot2_grade": 5,
+    "defect_seconds": 0.4667,
+    "defect_share": 0.0283,
+    "observed_seconds": 16.5,
+    "review_required": false,
+    "bad_data": false,
+    "state_timing_jitter": 0.0026,
+    "state_clock_irregular": false,
+    "caps": [],
+    "evidence": [
+      {
+        "side": "right_arm",
+        "kind": "repeated_fast_reversal",
+        "start_s": 15.466666221618652,
+        "end_s": 15.933333396911621,
+        "arm_speed": 0.199
+      },
+      {
+        "side": "right_arm",
+        "kind": "speed_troughs",
+        "count": 1,
+        "max_in_span": 1,
+        "times_s": [
+          13.933
+        ],
+        "dense_spans": []
+      }
+    ]
+  },
+  {
+    "id": "release_subtask_2",
+    "episode_id": "办公/办公收纳/episode_000075",
+    "interval": [
+      28.533333333333335,
+      36.03333333333333
+    ],
+    "version": "state-quality-v1.0",
+    "grade": 5,
+    "label": "5",
+    "remove": false,
+    "reasons": [],
+    "state_quality": 5.0,
+    "window_grade": 5,
+    "pilot2_grade": 5,
+    "defect_seconds": 0.0,
+    "defect_share": 0.0,
+    "observed_seconds": 7.5,
+    "review_required": false,
+    "bad_data": false,
+    "state_timing_jitter": 0.0,
+    "state_clock_irregular": false,
+    "caps": [],
+    "evidence": []
+  },
+  {
+    "id": "release_subtask_3",
+    "episode_id": "办公/办公收纳/episode_000075",
+    "interval": [
+      36.03333333333333,
+      46.53333333333333
+    ],
+    "version": "state-quality-v1.0",
+    "grade": 5,
+    "label": "5",
+    "remove": false,
+    "reasons": [],
+    "state_quality": 5.0,
+    "window_grade": 5,
+    "pilot2_grade": 5,
+    "defect_seconds": 0.0,
+    "defect_share": 0.0,
+    "observed_seconds": 10.5,
+    "review_required": false,
+    "bad_data": false,
+    "state_timing_jitter": 0.0,
+    "state_clock_irregular": false,
+    "caps": [],
+    "evidence": []
+  },
+  {
+    "id": "release_subtask_4",
+    "episode_id": "办公/办公收纳/episode_000075",
+    "interval": [
+      46.53333333333333,
+      60.03333333333333
+    ],
+    "version": "state-quality-v1.0",
+    "grade": 5,
+    "label": "5",
+    "remove": false,
+    "reasons": [],
+    "state_quality": 5.0,
+    "window_grade": 5,
+    "pilot2_grade": 5,
+    "defect_seconds": 0.0,
+    "defect_share": 0.0,
+    "observed_seconds": 13.5,
+    "review_required": false,
+    "bad_data": false,
+    "state_timing_jitter": 0.0,
+    "state_clock_irregular": false,
+    "caps": [],
+    "evidence": []
+  }
+]
