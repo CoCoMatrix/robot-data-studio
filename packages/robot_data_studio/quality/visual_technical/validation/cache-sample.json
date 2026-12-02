@@ -1,0 +1,222 @@
+{
+ "description": "Stratified cache sample: up to 400 subtasks (>= 1 s) per robot of the 10 datasets with readable video, scored by visual-quality v1.0. Defect shares are defect seconds over camera seconds (views may overlap in type).",
+ "subtasks": 8861,
+ "grades": {
+  "4": 57,
+  "5": 8804
+ },
+ "score_min": 4.0055,
+ "score_p01": 4.5838,
+ "score_median": 4.9299,
+ "datasets": {
+  "agibotworld-beta": {
+   "subtasks": 400,
+   "views": [
+    "primary"
+   ],
+   "score_min": 4.7281,
+   "score_p01": 4.8476,
+   "score_median": 5.0,
+   "grades": {
+    "5": 400
+   },
+   "defect_share_of_camera_time": {
+    "overexposure": 0.0207,
+    "blur": 0.0121,
+    "codec_grid_candidate": 0.0057,
+    "underexposure": 0.0056,
+    "pixelation": 0.0031
+   }
+  },
+  "astribot-s1": {
+   "subtasks": 400,
+   "views": [
+    "left_wrist",
+    "primary",
+    "right_wrist"
+   ],
+   "score_min": 4.7956,
+   "score_p01": 4.8597,
+   "score_median": 4.9432,
+   "grades": {
+    "5": 400
+   },
+   "defect_share_of_camera_time": {
+    "blur": 0.119,
+    "pixelation": 0.0258,
+    "codec_grid_candidate": 0.0013,
+    "overexposure": 0.0
+   }
+  },
+  "fineart": {
+   "subtasks": 400,
+   "views": [
+    "left_wrist",
+    "primary",
+    "right_wrist"
+   ],
+   "score_min": 4.7299,
+   "score_p01": 4.7704,
+   "score_median": 4.8906,
+   "grades": {
+    "5": 400
+   },
+   "defect_share_of_camera_time": {
+    "blur": 0.1764,
+    "underexposure": 0.0745,
+    "overexposure": 0.0735,
+    "pixelation": 0.0056,
+    "codec_grid_candidate": 0.0029
+   }
+  },
+  "galaxea": {
+   "subtasks": 400,
+   "views": [
+    "left_wrist",
+    "primary",
+    "right_wrist"
+   ],
+   "score_min": 4.6745,
+   "score_p01": 4.7649,
+   "score_median": 4.9089,
+   "grades": {
+    "5": 400
+   },
+   "defect_share_of_camera_time": {
+    "blur": 0.0952,
+    "overexposure": 0.0933,
+    "underexposure": 0.0564,
+    "pixelation": 0.0158,
+    "codec_grid_candidate": 0.0032
+   }
+  },
+  "gr3": {
+   "subtasks": 1200,
+   "views": [
+    "primary"
+   ],
+   "score_min": 4.4049,
+   "score_p01": 4.8364,
+   "score_median": 5.0,
+   "grades": {
+    "4": 1,
+    "5": 1199
+   },
+   "defect_share_of_camera_time": {
+    "underexposure": 0.0192,
+    "pixelation": 0.0042,
+    "blur": 0.0039,
+    "overexposure": 0.0039,
+    "codec_grid_candidate": 0.0008
+   }
+  },
+  "lingyu": {
+   "subtasks": 354,
+   "views": [
+    "left_wrist",
+    "primary",
+    "right_wrist"
+   ],
+   "score_min": 4.7645,
+   "score_p01": 4.802,
+   "score_median": 4.9239,
+   "grades": {
+    "5": 354
+   },
+   "defect_share_of_camera_time": {
+    "blur": 0.1502,
+    "underexposure": 0.0453,
+    "overexposure": 0.0234,
+    "pixelation": 0.0063,
+    "codec_grid_candidate": 0.0008
+   }
+  },
+  "rdt": {
+   "subtasks": 400,
+   "views": [
+    "left_wrist",
+    "primary",
+    "right_wrist"
+   ],
+   "score_min": 4.0055,
+   "score_p01": 4.2057,
+   "score_median": 4.7255,
+   "grades": {
+    "4": 53,
+    "5": 347
+   },
+   "defect_share_of_camera_time": {
+    "codec_grid_candidate": 0.3336,
+    "blur": 0.2206,
+    "overexposure": 0.1507,
+    "pixelation": 0.0427,
+    "underexposure": 0.0302
+   }
+  },
+  "robocoin": {
+   "subtasks": 4507,
+   "views": [
+    "left_wrist",
+    "primary",
+    "right_wrist"
+   ],
+   "score_min": 4.4359,
+   "score_p01": 4.7046,
+   "score_median": 4.9175,
+   "grades": {
+    "4": 1,
+    "5": 4506
+   },
+   "defect_share_of_camera_time": {
+    "blur": 0.124,
+    "overexposure": 0.0986,
+    "underexposure": 0.0424,
+    "pixelation": 0.0086,
+    "codec_grid_candidate": 0.0029
+   }
+  },
+  "sharpadex": {
+   "subtasks": 400,
+   "views": [
+    "left_wrist",
+    "primary",
+    "right_wrist"
+   ],
+   "score_min": 4.8301,
+   "score_p01": 4.8838,
+   "score_median": 4.9756,
+   "grades": {
+    "5": 400
+   },
+   "defect_share_of_camera_time": {
+    "blur": 0.0434,
+    "underexposure": 0.0106,
+    "overexposure": 0.01,
+    "pixelation": 0.0026,
+    "codec_grid_candidate": 0.0023
+   }
+  },
+  "web-dataset": {
+   "subtasks": 400,
+   "views": [
+    "left_wrist",
+    "primary",
+    "right_wrist"
+   ],
+   "score_min": 4.403,
+   "score_p01": 4.5571,
+   "score_median": 4.8995,
+   "grades": {
+    "4": 2,
+    "5": 398
+   },
+   "defect_share_of_camera_time": {
+    "overexposure": 0.0846,
+    "blur": 0.0821,
+    "underexposure": 0.0577,
+    "codec_grid_candidate": 0.0457,
+    "pixelation": 0.0249
+   }
+  }
+ }
+}

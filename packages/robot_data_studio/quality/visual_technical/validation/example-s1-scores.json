@@ -1,0 +1,128 @@
+[
+  {
+    "id": "release_subtask_0",
+    "episode_id": "办公/办公收纳/episode_000075",
+    "interval": [
+      0.0,
+      12.033333333333333
+    ],
+    "version": "visual-quality-v1.0",
+    "visual_quality": 4.9569,
+    "grade": 5,
+    "status": "experimental",
+    "usable_signal_fraction": 1.0,
+    "worst_interval_s": [
+      4.4,
+      4.9
+    ],
+    "view_scores": {
+      "head_camera": 4.9818,
+      "right_wrist_camera": 4.8917,
+      "left_wrist_camera": 4.9158
+    },
+    "defect_seconds": {
+      "blur": 3.3,
+      "pixelation": 0.2
+    }
+  },
+  {
+    "id": "release_subtask_1",
+    "episode_id": "办公/办公收纳/episode_000075",
+    "interval": [
+      12.033333333333333,
+      28.533333333333335
+    ],
+    "version": "visual-quality-v1.0",
+    "visual_quality": 4.9625,
+    "grade": 5,
+    "status": "experimental",
+    "usable_signal_fraction": 1.0,
+    "worst_interval_s": [
+      24.5,
+      25.0
+    ],
+    "view_scores": {
+      "head_camera": 5.0,
+      "right_wrist_camera": 4.9624,
+      "left_wrist_camera": 4.8914
+    },
+    "defect_seconds": {
+      "blur": 1.7
+    }
+  },
+  {
+    "id": "release_subtask_2",
+    "episode_id": "办公/办公收纳/episode_000075",
+    "interval": [
+      28.533333333333335,
+      36.03333333333333
+    ],
+    "version": "visual-quality-v1.0",
+    "visual_quality": 4.9651,
+    "grade": 5,
+    "status": "experimental",
+    "usable_signal_fraction": 1.0,
+    "worst_interval_s": [
+      33.0,
+      33.5
+    ],
+    "view_scores": {
+      "head_camera": 5.0,
+      "right_wrist_camera": 4.9471,
+      "left_wrist_camera": 4.9025
+    },
+    "defect_seconds": {
+      "blur": 2.0
+    }
+  },
+  {
+    "id": "release_subtask_3",
+    "episode_id": "办公/办公收纳/episode_000075",
+    "interval": [
+      36.03333333333333,
+      46.53333333333333
+    ],
+    "version": "visual-quality-v1.0",
+    "visual_quality": 4.9511,
+    "grade": 5,
+    "status": "experimental",
+    "usable_signal_fraction": 1.0,
+    "worst_interval_s": [
+      40.5,
+      41.0
+    ],
+    "view_scores": {
+      "head_camera": 4.934,
+      "right_wrist_camera": 4.9378,
+      "left_wrist_camera": 4.9357
+    },
+    "defect_seconds": {
+      "blur": 2.7
+    }
+  },
+  {
+    "id": "release_subtask_4",
+    "episode_id": "办公/办公收纳/episode_000075",
+    "interval": [
+      46.53333333333333,
+      60.03333333333333
+    ],
+    "version": "visual-quality-v1.0",
+    "visual_quality": 4.9336,
+    "grade": 5,
+    "status": "experimental",
+    "usable_signal_fraction": 1.0,
+    "worst_interval_s": [
+      58.1,
+      58.6
+    ],
+    "view_scores": {
+      "head_camera": 4.915,
+      "right_wrist_camera": 4.9357,
+      "left_wrist_camera": 4.8904
+    },
+    "defect_seconds": {
+      "blur": 4.8
+    }
+  }
+]
